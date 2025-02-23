@@ -9,5 +9,5 @@ step-4- text doc
 ![{3DF7C7CF-E9D3-4734-B7B0-738A2CC7CDB9}](https://github.com/user-attachments/assets/4a81531a-31e1-407c-b876-4dd7ba26bebc)
 step-5- user name and email
 ![{CDA30CE6-FFED-485B-8E22-36E63E5B30BE}](https://github.com/user-attachments/assets/90770016-1a90-4dc5-ac19-770642e313e7)
-
-
+step-6- Added text file
+![{0A07BE72-B4D7-41D3-9B07-366EF18D5A95}](https://github.com/user-attachments/assets/2f52fa06-2f90-483b-bd71-97024ae21a23)
