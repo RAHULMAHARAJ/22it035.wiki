@@ -7,4 +7,7 @@ step-3- git init
 ![{8A97002E-B7CA-43FB-B63E-5110F6ACF141}](https://github.com/user-attachments/assets/7af0fe9b-7eeb-4e65-8c30-502b5b06ff88)
 step-4- text doc
 ![{3DF7C7CF-E9D3-4734-B7B0-738A2CC7CDB9}](https://github.com/user-attachments/assets/4a81531a-31e1-407c-b876-4dd7ba26bebc)
+step-5- user name and email
+![{CDA30CE6-FFED-485B-8E22-36E63E5B30BE}](https://github.com/user-attachments/assets/90770016-1a90-4dc5-ac19-770642e313e7)
+
 
