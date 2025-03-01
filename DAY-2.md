@@ -14,6 +14,11 @@ step 7-docker run hello-world
 ![{EFC47291-5987-4CB8-85EC-51F39F955DD3}](https://github.com/user-attachments/assets/3fcbeab6-d3f0-47d9-a49f-b9aaf9315c7d)
 step 8-docker container ls
 ![{BFBC64F8-F192-48CC-85D5-5584D25A6500}](https://github.com/user-attachments/assets/b2c4c5ca-ebd2-4005-a792-c3c4e8956e0d)
+step 9-docker ps
+![{CF70B300-71CA-489F-B4A0-2E37B3506511}](https://github.com/user-attachments/assets/9f06d9d5-caa0-4ecf-9d6a-193b495dbd1a)
+step 10-docker ps -a
+![{172B7581-CD41-4C0F-BDB3-EEFA49EC090F}](https://github.com/user-attachments/assets/8ee210b2-dd76-4742-9c49-fd13c0464d42)
+
 
 
 
