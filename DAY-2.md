@@ -1,0 +1,6 @@
+step 1-docker
+![{8824A3EA-4D9C-41B8-B132-1F94E00C7464}](https://github.com/user-attachments/assets/62735562-113e-4e17-9862-d8b26b996d71)
+step 2-docker login
+![{F1FC04FA-B09C-4729-B061-153D845AADD2}](https://github.com/user-attachments/assets/4b9901f5-441a-44ba-be2a-24588d12918f)
+step 3- 
+
