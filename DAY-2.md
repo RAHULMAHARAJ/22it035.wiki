@@ -36,6 +36,11 @@ step 18-docker login
 ![{E27D2175-DDA6-4B5A-9CB5-D2D771BD16FA}](https://github.com/user-attachments/assets/36476fd2-717b-4f40-9889-06a528081924)
 step 19-flask
 ![{1C2B2AB0-C836-46F6-8729-CBA61E474466}](https://github.com/user-attachments/assets/73fa701e-d4e3-4ffd-959e-710c440201cc)
+step 20-hello world
+![{9A1208AA-BE93-4B8D-8F10-B6E474C11935}](https://github.com/user-attachments/assets/d7e27df7-7d25-4d1e-a03f-0b7faac1a652)
+step 21-details
+![{CAA57D6E-2715-4DA9-923D-1010F82935C6}](https://github.com/user-attachments/assets/5a1d3a43-3e5b-4c7f-b0ee-95e24c604de1)
+
 
 
 
