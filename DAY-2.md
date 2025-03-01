@@ -14,21 +14,21 @@ step 7-docker run hello-world
 ![{EFC47291-5987-4CB8-85EC-51F39F955DD3}](https://github.com/user-attachments/assets/3fcbeab6-d3f0-47d9-a49f-b9aaf9315c7d)
 step 8-docker container ls
 ![{BFBC64F8-F192-48CC-85D5-5584D25A6500}](https://github.com/user-attachments/assets/b2c4c5ca-ebd2-4005-a792-c3c4e8956e0d)
-step 9-docker ps
+### step 9-docker ps
 ![{CF70B300-71CA-489F-B4A0-2E37B3506511}](https://github.com/user-attachments/assets/9f06d9d5-caa0-4ecf-9d6a-193b495dbd1a)
-step 10-docker ps -a
+### step 10-docker ps -a
 ![{172B7581-CD41-4C0F-BDB3-EEFA49EC090F}](https://github.com/user-attachments/assets/8ee210b2-dd76-4742-9c49-fd13c0464d42)
-step 11-docker rm <cont_id>
+### step 11-docker rm <cont_id>
 ![{403665C2-2765-4E50-8834-E9067825603B}](https://github.com/user-attachments/assets/ab78e7a2-7320-4a4f-8921-9a136eae2039)
-step 12-docker pull docker/getting-started
+### step 12-docker pull docker/getting-started
 ![{203D0487-B9F2-46AB-B107-90BD9D0276D3}](https://github.com/user-attachments/assets/841466e9-ba5a-4d51-9975-b32f96c65bf5)
-step 13-docker run docker/getting-started
+### step 13-docker run docker/getting-started
 ![{DE4AAEBC-1C7B-4C72-B077-DC37CA89D819}](https://github.com/user-attachments/assets/b78e8702-ed3c-4646-a4b7-ce448718482d)
-step 14-docker run -d docker/getting-started
+### step 14-docker run -d docker/getting-started
 ![{2760BAB6-6125-422F-BFF0-0FBDE14C6BB2}](https://github.com/user-attachments/assets/fe55103c-3fcf-4060-9c47-97b8b6424351)
-step 15-docker run docker/getting-started ls
+### step 15-docker run docker/getting-started ls
 ![{E6C23DA0-8995-4689-BB64-6C73A681305D}](https://github.com/user-attachments/assets/395c7609-a4c3-4436-8114-22d559cdfc3d)
-step 16-docker ps
+### step 16-docker ps
 ![{092790C7-3579-4001-8C04-456F50CB12F0}](https://github.com/user-attachments/assets/1c8eadb6-9195-47f8-8596-260d14479139)
 
 
