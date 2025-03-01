@@ -26,6 +26,8 @@ step 13-docker run docker/getting-started
 ![{DE4AAEBC-1C7B-4C72-B077-DC37CA89D819}](https://github.com/user-attachments/assets/b78e8702-ed3c-4646-a4b7-ce448718482d)
 step 14-docker run -d docker/getting-started
 ![{2760BAB6-6125-422F-BFF0-0FBDE14C6BB2}](https://github.com/user-attachments/assets/fe55103c-3fcf-4060-9c47-97b8b6424351)
+step 15-docker run docker/getting-started ls
+![{E6C23DA0-8995-4689-BB64-6C73A681305D}](https://github.com/user-attachments/assets/395c7609-a4c3-4436-8114-22d559cdfc3d)
 
 
 
