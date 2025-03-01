@@ -22,6 +22,9 @@ step 11-docker rm <cont_id>
 ![{403665C2-2765-4E50-8834-E9067825603B}](https://github.com/user-attachments/assets/ab78e7a2-7320-4a4f-8921-9a136eae2039)
 step 12-docker pull docker/getting-started
 ![{203D0487-B9F2-46AB-B107-90BD9D0276D3}](https://github.com/user-attachments/assets/841466e9-ba5a-4d51-9975-b32f96c65bf5)
+step 13-docker run docker/getting-started
+![{DE4AAEBC-1C7B-4C72-B077-DC37CA89D819}](https://github.com/user-attachments/assets/b78e8702-ed3c-4646-a4b7-ce448718482d)
+
 
 
 
