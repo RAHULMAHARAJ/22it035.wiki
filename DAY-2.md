@@ -20,7 +20,8 @@ step 10-docker ps -a
 ![{172B7581-CD41-4C0F-BDB3-EEFA49EC090F}](https://github.com/user-attachments/assets/8ee210b2-dd76-4742-9c49-fd13c0464d42)
 step 11-docker rm <cont_id>
 ![{403665C2-2765-4E50-8834-E9067825603B}](https://github.com/user-attachments/assets/ab78e7a2-7320-4a4f-8921-9a136eae2039)
-
+step 12-docker pull docker/getting-started
+![{203D0487-B9F2-46AB-B107-90BD9D0276D3}](https://github.com/user-attachments/assets/841466e9-ba5a-4d51-9975-b32f96c65bf5)
 
 
 
