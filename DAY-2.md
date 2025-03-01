@@ -12,7 +12,8 @@ step 6-docker rmi deleted
 ![{7E2C902C-1E66-474C-B5D6-6A2A3FD239AD}](https://github.com/user-attachments/assets/148249df-dbe5-44aa-ace0-ecbcb840e769)
 step 7-docker run hello-world
 ![{EFC47291-5987-4CB8-85EC-51F39F955DD3}](https://github.com/user-attachments/assets/3fcbeab6-d3f0-47d9-a49f-b9aaf9315c7d)
-
+step 8-docker container ls
+![{BFBC64F8-F192-48CC-85D5-5584D25A6500}](https://github.com/user-attachments/assets/b2c4c5ca-ebd2-4005-a792-c3c4e8956e0d)
 
 
 
