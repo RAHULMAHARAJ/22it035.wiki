@@ -6,6 +6,8 @@ step 3-docker version
 ![{89AA6EA8-FCB6-401E-A1C5-509CAF0C46DE}](https://github.com/user-attachments/assets/c2c6001d-f8a9-4041-9b7c-4976abf386d0)
 step 4-docker error
 ![{22A2D344-AC17-417F-882D-99906914D66D}](https://github.com/user-attachments/assets/e0dd68a2-3e2f-47cb-897f-0050df238f7f)
+step 5-docker hello-world
+![{DFAC8F31-ADA0-43CC-8A50-043C7039D0F4}](https://github.com/user-attachments/assets/3aa70039-b350-4ee2-bb70-257799aeae8b)
 
 
 
