@@ -8,6 +8,10 @@ step 4-docker error
 ![{22A2D344-AC17-417F-882D-99906914D66D}](https://github.com/user-attachments/assets/e0dd68a2-3e2f-47cb-897f-0050df238f7f)
 step 5-docker hello-world
 ![{DFAC8F31-ADA0-43CC-8A50-043C7039D0F4}](https://github.com/user-attachments/assets/3aa70039-b350-4ee2-bb70-257799aeae8b)
+step 6-docker rmi deleted
+![{7E2C902C-1E66-474C-B5D6-6A2A3FD239AD}](https://github.com/user-attachments/assets/148249df-dbe5-44aa-ace0-ecbcb840e769)
+
+
 
 
 
