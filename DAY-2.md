@@ -30,6 +30,9 @@ step 8-docker container ls
 ![{E6C23DA0-8995-4689-BB64-6C73A681305D}](https://github.com/user-attachments/assets/395c7609-a4c3-4436-8114-22d559cdfc3d)
 ### step 16-docker ps
 ![{092790C7-3579-4001-8C04-456F50CB12F0}](https://github.com/user-attachments/assets/1c8eadb6-9195-47f8-8596-260d14479139)
+step 17-localhost:35
+![{05C65D26-DE36-4A92-8453-05B804B1864C}](https://github.com/user-attachments/assets/300380c9-1067-46fa-a5f8-e7213df367df)
+
 
 
 
