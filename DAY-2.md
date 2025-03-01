@@ -18,6 +18,9 @@ step 9-docker ps
 ![{CF70B300-71CA-489F-B4A0-2E37B3506511}](https://github.com/user-attachments/assets/9f06d9d5-caa0-4ecf-9d6a-193b495dbd1a)
 step 10-docker ps -a
 ![{172B7581-CD41-4C0F-BDB3-EEFA49EC090F}](https://github.com/user-attachments/assets/8ee210b2-dd76-4742-9c49-fd13c0464d42)
+step 11-docker rm <cont_id>
+![{403665C2-2765-4E50-8834-E9067825603B}](https://github.com/user-attachments/assets/ab78e7a2-7320-4a4f-8921-9a136eae2039)
+
 
 
 
