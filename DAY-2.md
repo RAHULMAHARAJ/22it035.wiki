@@ -34,6 +34,8 @@ step 17-localhost:35
 ![{05C65D26-DE36-4A92-8453-05B804B1864C}](https://github.com/user-attachments/assets/300380c9-1067-46fa-a5f8-e7213df367df)
 step 18-docker login
 ![{E27D2175-DDA6-4B5A-9CB5-D2D771BD16FA}](https://github.com/user-attachments/assets/36476fd2-717b-4f40-9889-06a528081924)
+step 19-flask
+![{1C2B2AB0-C836-46F6-8729-CBA61E474466}](https://github.com/user-attachments/assets/73fa701e-d4e3-4ffd-959e-710c440201cc)
 
 
 
